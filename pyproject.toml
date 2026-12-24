@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-traps"
+version = "0.1.0"
+description = "Scan Python for sqlite3 mistakes that lose data, corrupt quietly, or fail late"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+sqlite-traps = "sqlite_traps.cli:main"
+
+[tool.setuptools]
+packages = ["sqlite_traps"]
